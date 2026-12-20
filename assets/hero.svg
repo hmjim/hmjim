@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 124" width="860" height="124">
   <defs>
     <linearGradient id="topAccent" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.9" />
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.95" />
       <stop offset="50%" stop-color="#818cf8" stop-opacity="0.9" />
-      <stop offset="100%" stop-color="#10b981" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.3" />
     </linearGradient>
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0d1117" />
@@ -23,8 +23,8 @@
   <rect class="bg" x="0.5" y="0.5" width="859" height="123" rx="10" />
   <line x1="12" y1="1" x2="848" y2="1" stroke="url(#topAccent)" stroke-width="2" />
 
-  <text x="28" y="38" class="title">Principal AI, Blockchain (EVM) &amp; High-Load Systems Architect</text>
-  <text x="28" y="60" class="sub">Autonomous Multi-Agent Systems &#183; Low-Latency Inference &#183; On-Chain Core &#183; Distributed Backends</text>
+  <text x="28" y="38" class="title">Senior AI Engineer &#183; Production LLM &amp; Agentic Systems</text>
+  <text x="28" y="60" class="sub">Multi-Agent Workflows (LangGraph, MCP) &#183; Hybrid RAG &#183; vLLM Serving &#183; High-Load Backend</text>
 
   <text x="640" y="36" class="meta-label">TG    :</text>
   <text x="692" y="36" class="meta-val">@hmjim</text>
@@ -34,16 +34,16 @@
   <line x1="28" y1="74" x2="832" y2="74" stroke="#21262d" stroke-width="1" />
 
   <g transform="translate(28, 86)">
-    <rect class="badge" x="0" y="0" width="154" height="24" rx="5" />
-    <text x="12" y="16" class="badge-text">16+ YRS IN PRODUCTION</text>
+    <rect class="badge" x="0" y="0" width="160" height="24" rx="5" />
+    <text x="12" y="16" class="badge-text">16+ YRS ENGINEERING</text>
 
-    <rect class="badge" x="164" y="0" width="142" height="24" rx="5" />
-    <text x="176" y="16" class="badge-text">50TB+ DAILY TRAFFIC</text>
+    <rect class="badge" x="170" y="0" width="196" height="24" rx="5" />
+    <text x="182" y="16" class="badge-text">LANGGRAPH &amp; MCP AGENTS</text>
 
-    <rect class="badge" x="316" y="0" width="194" height="24" rx="5" />
-    <text x="328" y="16" class="badge-text">LLM AGENTS &amp; GPU INFERENCE</text>
+    <rect class="badge" x="376" y="0" width="198" height="24" rx="5" />
+    <text x="388" y="16" class="badge-text">VLLM &amp; HYBRID RAG (&lt;450MS)</text>
 
-    <rect class="badge" x="520" y="0" width="184" height="24" rx="5" />
-    <text x="532" y="16" class="badge-text">EVM &amp; GO NODE INDEXERS</text>
+    <rect class="badge" x="584" y="0" width="166" height="24" rx="5" />
+    <text x="596" y="16" class="badge-text">EVALS &amp; HIGH-LOAD PROD</text>
   </g>
 </svg>

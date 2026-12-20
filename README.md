@@ -1,40 +1,38 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/hmjim/hmjim/main/assets/hero.svg?v=4" width="100%" alt="Principal AI & Blockchain Systems Architect" />
+  <img src="https://raw.githubusercontent.com/hmjim/hmjim/main/assets/hero.svg?v=5" width="100%" alt="Senior AI Engineer — Production LLM & Agentic Systems" />
 </p>
 
 <table width="100%">
   <tr>
     <td width="33%" valign="top">
-      <b>AI Infrastructure &amp; Agentic Systems</b>
+      <b>Agents, Orchestration &amp; Evals</b>
       <ul>
-        <li><b>LangGraph</b> state machines &amp; <b>Temporal.io</b> durable agent execution.</li>
-        <li><b>Model Context Protocol (MCP)</b> server architecture, AST code tooling &amp; sandboxed Docker runtimes.</li>
-        <li>Self-hosted GPU inference: <b>vLLM</b> (PagedAttention, Chunked Prefill, AWQ/FP8, continuous batching) + Redis semantic cache.</li>
-        <li>Hybrid RAG: <b>Qdrant</b> dense vectors + <b>BM25</b> lexical search + <b>BGE-Reranker</b> cross-encoders.</li>
-        <li>Real-time multimodal: <b>Silero VAD</b> + <b>faster-whisper</b> raw PCM streaming (&lt;200ms) + Vision LLMs.</li>
-        <li>Programmatic optimization &amp; CI evals: <b>DSPy</b>, <b>Arize Phoenix</b>.</li>
+        <li>Stateful multi-agent workflows on <b>LangGraph</b> &amp; <b>Model Context Protocol (MCP)</b>.</li>
+        <li>Deterministic execution: AST code tooling, isolated Docker sandboxes, <b>Pydantic v2</b> schema validation &amp; fallback loops.</li>
+        <li>Automated CI/CD evaluation harnesses (250+ golden cases) with <b>Arize Phoenix</b>, <b>DeepEval</b> &amp; calibrated LLM-as-a-judge.</li>
+        <li>Prompt-injection defense &amp; pre-retrieval RBAC guardrails.</li>
       </ul>
-      <p><sub><code>Python</code> <code>PyTorch</code> <code>vLLM</code> <code>LangGraph</code> <code>MCP</code> <code>Temporal</code> <code>Qdrant</code> <code>faster-whisper</code> <code>DSPy</code> <code>Phoenix</code></sub></p>
+      <p><sub><code>Python</code> <code>LangGraph</code> <code>MCP</code> <code>Pydantic</code> <code>Arize Phoenix</code> <code>DeepEval</code> <code>RAGAS</code></sub></p>
     </td>
     <td width="33%" valign="top">
-      <b>Blockchain, EVM &amp; Algo-Trading</b>
+      <b>RAG, Inference &amp; Multimodal AI</b>
       <ul>
-        <li><b>Solidity</b> &amp; <b>Yul</b> inline assembly (<b>Foundry</b>, <b>Slither</b>): transient storage (<b>EIP-1153</b>), 256-bit slot packing, <b>ERC-4337</b>, <b>EIP-712</b> gasless auth.</li>
-        <li>Custom execution-layer indexers in <b>Go</b> over <b>Reth / Geth</b> JSON-RPC &amp; WebSockets (<code>eth_subscribe</code>, <code>trace_block</code>) with <code>parentHash</code> reorg state rollbacks.</li>
-        <li>MEV-resistant tx relayers: distributed Redis sequential nonce locks, EIP-1559 fee engines, <b>Flashbots</b> private bundles.</li>
-        <li>Crypto algorithmic trading engines: low-latency WebSocket orderbook ingestion, grid execution &amp; idempotent balance accounting.</li>
+        <li>Production Hybrid RAG: <b>Qdrant</b> dense vectors + <b>BM25</b> lexical search + <b>BGE-Reranker</b> cross-encoders &amp; parent-child chunking.</li>
+        <li>Self-hosted GPU serving via <b>vLLM</b> (PagedAttention, continuous batching, AWQ/FP8) + tiered routing &amp; <b>Redis</b> semantic caching.</li>
+        <li>Real-time multimodal pipelines: <b>Silero VAD</b> + <b>faster-whisper</b> raw PCM streaming (&lt;200ms) + Vision LLMs.</li>
+        <li>Model adaptation &amp; fine-tuning: <b>PyTorch</b>, <b>LoRA / QLoRA</b>.</li>
       </ul>
-      <p><sub><code>Solidity</code> <code>Yul</code> <code>Foundry</code> <code>Go</code> <code>EIP-1153</code> <code>ERC-4337</code> <code>EIP-712</code> <code>Viem</code> <code>Reth/Geth</code> <code>Flashbots</code></sub></p>
+      <p><sub><code>vLLM</code> <code>Qdrant</code> <code>pgvector</code> <code>BM25</code> <code>PyTorch</code> <code>faster-whisper</code> <code>Silero VAD</code></sub></p>
     </td>
     <td width="33%" valign="top">
-      <b>High-Load Core &amp; Distributed Data</b>
+      <b>High-Load Backend &amp; Data</b>
       <ul>
-        <li>Sole tech lead across 20+ production platforms handling <b>50TB+ daily traffic</b>.</li>
-        <li><b>PostgreSQL</b> declarative partitioning &amp; planner tuning (<code>EXPLAIN ANALYZE</code>); <b>ClickHouse</b> (MergeTree) sub-second analytics over 100M+ rows.</li>
-        <li>Event-driven pipelines on <b>Apache Kafka (KRaft)</b> with strict idempotency (transactional outbox, atomic upserts, zero data loss).</li>
-        <li>Cloud &amp; GPU orchestration: <b>Kubernetes (EKS)</b>, <b>Karpenter</b>, Docker, OpenTelemetry, L7 WAF / DDoS-Guard defense.</li>
+        <li>16+ years building distributed systems (20+ production platforms, up to <b>50TB/day</b> peak traffic).</li>
+        <li><b>PostgreSQL</b> partitioning &amp; query tuning (<code>EXPLAIN ANALYZE</code>); <b>ClickHouse</b> sub-500ms analytics over 100M+ rows.</li>
+        <li>Fault-tolerant event streaming on <b>Apache Kafka</b> &amp; <b>Redis</b> with strict idempotency.</li>
+        <li>Production ops: <b>FastAPI</b>, <b>Go</b>, <b>TypeScript</b>, Docker, <b>Kubernetes (AWS EKS)</b>, OpenTelemetry.</li>
       </ul>
-      <p><sub><code>Go</code> <code>Python</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>ClickHouse</code> <code>Redis</code> <code>Kafka</code> <code>K8s</code> <code>Karpenter</code> <code>AWS</code></sub></p>
+      <p><sub><code>Python</code> <code>FastAPI</code> <code>Go</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>ClickHouse</code> <code>Kafka</code> <code>K8s</code> <code>AWS</code></sub></p>
     </td>
   </tr>
 </table>
