@@ -1,8 +1,9 @@
-**Senior AI & Backend Engineer** · 16+ years in production systems.
+**Senior Backend & AI Systems Engineer** · 16+ years in production.
 
-I build production LLM tooling and high-load backend infrastructure:
-- **AI / LLM:** stateful agents (`LangGraph`, `MCP`), hybrid RAG (`Qdrant` + `BM25` + reranking), self-hosted inference (`vLLM`), real-time voice/vision (`Silero VAD`, `faster-whisper`).
-- **Backend & Data:** `Python` (`FastAPI`), `Go`, `TypeScript`, `PostgreSQL`, `ClickHouse`, `Redis`, `Kafka`, `Kubernetes`.
+I build high-load backend infrastructure and production LLM/agent tooling:
+- **Core Stack:** `PHP 8` (`Symfony`, `Laravel`, native), `TypeScript` / `Node.js`, `Go`, `Python`.
+- **AI / LLM:** autonomous agents (`TypeScript`, `Python`, `MCP`, `LangGraph`), hybrid RAG (`Qdrant` + `BM25` + reranking), self-hosted inference (`vLLM`), real-time voice/vision (`Silero VAD`, `faster-whisper`).
+- **Data & Infra:** `PostgreSQL`, `ClickHouse`, `Redis`, `Kafka`, `Elasticsearch`, `Docker`, `Kubernetes`, `AWS`.
 
 **Public code:**
 - [MyLittleSkynet](https://github.com/hmjim/MyLittleSkynet) — autonomous OS & terminal agent (`TypeScript`, tool-calling, LLM orchestration).
